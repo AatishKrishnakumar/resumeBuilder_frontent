@@ -1,0 +1,21 @@
+#img {
+  height: 100vh;
+  background-image: url("https://ai-r-builder-dec25.vercel.app/landing.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#link {
+  background-color: rgb(155, 120, 86);
+  padding: 10px 14px;
+  font-size: 17px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#images img {
+  width: 100px;
+  padding: 2px;
+}
